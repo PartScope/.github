@@ -1,12 +1,18 @@
-<a href="https://partscope.madtom.us/"><img align="right" width="88" alt="PartScope" src="https://raw.githubusercontent.com/PartScope/PartScope/main/apps/web/public/icon192.png"></a>
+<a href="https://partscope.madtom.us/"><img width="100%" src="https://raw.githubusercontent.com/PartScope/.github/main/profile/art/cover.jpg" alt="PartScope · 3D hardware atlas and PC builder"></a>
 
-# PartScope
+<p align="center">
+  <a href="https://partscope.madtom.us/?lang=en"><strong>Open the atlas</strong></a>　 · 　<a href="https://partscope.madtom.us/?lang=en#build/demo/g360-atmos-ii-pro-gold">Try a build</a>　 · 　<a href="https://partscope-models.madtom.us/?lang=en">Browse models</a>　 · 　<a href="https://github.com/PartScope/.github/blob/main/profile/README.zh-CN.md">简体中文</a>
+</p>
 
-**[Open the 3D hardware atlas](https://partscope.madtom.us/)** · [PC builder](https://partscope.madtom.us/#build/demo/nh-c14s) · [简体中文](https://github.com/PartScope/.github/blob/main/profile/README.zh-CN.md)
+### Will the cooler clear the memory?
 
-Explore PC components in 3D, take them apart and test a build before buying hardware. Start with a [Noctua NH-C14S](https://partscope.madtom.us/#nh-c14s), then check the fan against the memory in the builder.
+Open the [NH-C14S](https://partscope.madtom.us/?lang=en#nh-c14s) and choose **Exploded view** to see how the fan clips underneath the fins. Then [put it in a compact PC](https://partscope.madtom.us/?lang=en#build/demo/nh-c14s), rotate the cooler and check the space above the memory. You can do all of this in a browser.
 
-- [PartScope](https://github.com/PartScope/PartScope) runs the viewer, builder and local workshop.
-- [PartScope Models](https://github.com/PartScope/PartScope-Models) contains the open models, mounting data, credits and sources.
+| Project | Where to start |
+| --- | --- |
+| **[PartScope](https://github.com/PartScope/PartScope)** | Explore the viewer, PC builder and local modeling workshop. [Run it locally](https://github.com/PartScope/PartScope/releases/latest) or [contribute code](https://github.com/PartScope/PartScope/blob/main/CONTRIBUTING.md). |
+| **[PartScope Models](https://github.com/PartScope/PartScope-Models)** | Inspect the geometry, mounting points and sources behind a part. [Edit a model](https://github.com/PartScope/PartScope-Models/blob/main/CONTRIBUTING.md) or [report a discrepancy](https://github.com/PartScope/PartScope-Models/issues/new?template=model-fix.yml). |
 
-[Request a model](https://github.com/PartScope/PartScope-Models/issues/new?template=request.yml) · [Join the discussion](https://github.com/PartScope/PartScope/discussions)
+[Request a component or a complete build](https://github.com/PartScope/PartScope-Models/issues/new?template=request.yml)　·　[Discuss a build](https://github.com/PartScope/PartScope/discussions)
+
+<sub>Software · <a href="https://github.com/PartScope/PartScope/blob/main/LICENSE">AGPL-3.0-only</a>　 Original models · <a href="https://github.com/PartScope/PartScope-Models/blob/main/LICENSE">CC BY-SA 4.0</a>　 <a href="https://github.com/PartScope/PartScope-Models/blob/main/NOTICE.md">Credits and exceptions</a></sub>
